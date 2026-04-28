@@ -1,0 +1,121 @@
+.variado {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.corpo {
+  background: #f5f5f5;
+}
+
+.cabeçario {
+  background: #e30613;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+}
+
+.cabeçario .input {
+  width: 300px;
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+}
+
+.cabeçario .navegação a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.contato {
+  text-align: center;
+  padding: 40px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  gap: 20px;
+}
+
+.info {
+  background: #e30613;
+  color: white;
+  padding: 30px;
+  width: 300px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.info h2 {
+  margin-bottom: 20px;
+}
+
+.info p {
+  margin: 10px 0;
+}
+
+.social span {
+  margin-right: 10px;
+  font-size: 20px;
+}
+
+.formulario {
+  background: #eee;
+  padding: 30px;
+  border-radius: 10px;
+  width: 400px;
+}
+
+.linha {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.linha input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-bottom: 1px solid #999;
+  background: transparent;
+}
+
+textarea {
+  width: 100%;
+  height: 80px;
+  padding: 10px;
+  border: none;
+  border-bottom: 1px solid #999;
+  background: transparent;
+  margin-bottom: 20px;
+}
+
+.botão {
+  background: black;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.rodapé {
+  background: #e30613;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.links a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin: 5px 0;
+}
